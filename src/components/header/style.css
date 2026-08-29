@@ -1,0 +1,26 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid #ccc;
+    padding: 15px 30px;
+    position: relative;
+    background-color: #f5f6ff;
+    height: 5vh;
+}
+
+.logo {
+    font-size: 24px;
+    color: #2c2c2c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-btn {
+    padding: 5px 12px;
+    font-size: 16px;
+    border: 1px solid #aaa;
+    background-color: #d3d3d3;
+    cursor: pointer;
+    border-radius: 8px;
+}
